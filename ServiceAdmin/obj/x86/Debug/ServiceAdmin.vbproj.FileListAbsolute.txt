@@ -1,0 +1,11 @@
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.AgregarService.resources
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.EditarService.resources
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.MenuInicio.resources
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.Resources.resources
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.vbproj.GenerateResource.Cache
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\bin\Debug\ServiceAdmin.exe
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\bin\Debug\ServiceAdmin.pdb
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\bin\Debug\ServiceAdmin.xml
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.exe
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.xml
+E:\ServiceAdmin\ServiceAdmin\ServiceAdmin\obj\x86\Debug\ServiceAdmin.pdb
